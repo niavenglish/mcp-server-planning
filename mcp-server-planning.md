@@ -5,7 +5,6 @@
 **Project Name:** Book Search and Reading List Application
 
 ## A. Underlying API Selection
-## A. Underlying API Selection
 
 For this assignment, I decided to continue using the Open Library API from my previous RESTful API planning assignment. This API allows users to search for books and retrieve information such as the title, author, and publication year.
 
@@ -50,7 +49,6 @@ For example, if a user wants to update their reading progress, the PUT request m
 - 500: Internal server error
 - 502: External API error
 
-## B. MCP Capability Mapping
 ## B. MCP Capability Mapping
 
 For my application, I plan to use three main MCP capabilities: tools, resources, and prompts. These will allow the AI model to interact with my RESTful API without having to create HTTP requests on its own.
@@ -130,7 +128,6 @@ The MCP client and server will exchange JSON-RPC messages through stdio, while t
 If I decide to expand the application in the future, I could consider using Streamable HTTP for remote access.
 
 
-## C. Interaction Data Flow
 ## C. Interaction Data Flow
 
 The MCP server will act as a middleman between the AI model and my RESTful API. It will make sure the information provided by the AI is valid before sending a request to the Flask API.
@@ -282,7 +279,6 @@ This will allow the AI to explain the issue to the user without exposing sensiti
 
 
 ## D. Prompt Context and Parameter Extraction
-## D. Prompt Context and Parameter Extraction
 
 Instead of requiring users to fill out a traditional form, I plan to use MCP prompts to help collect information through natural language. This will make it easier for users to interact with my application.
 
@@ -366,8 +362,6 @@ I will use predefined API endpoints and parameterized SQL queries to prevent una
 
 If the application is expanded to support multiple users, I will also implement authentication and verify that each user can only access their own reading list.
 
-
-## E. Technology Stack
 ## E. Technology Stack
 
 For this project, I plan to continue using some of the same technologies from my previous RESTful API assignment while introducing additional libraries to support MCP integration.
@@ -395,8 +389,6 @@ FastMCP will help simplify the process of creating the MCP server, while HTTPX w
 
 I believe these technologies will work well together while keeping the application simple enough to develop, test, and maintain.
 
-
-## F. Implementation Steps
 ## F. Implementation Steps
 
 To develop my MCP server, I plan to break the process down into several steps. This will help me stay organized and identify any issues before moving on to the next stage of development.
@@ -465,7 +457,6 @@ I will document the available tools, resource URIs, prompts, required parameters
 I will also include instructions in the GitHub repository explaining how to install the required libraries, start the application, and test the MCP server.
 
 
-## Conclusion
 ## Conclusion
 
 This assignment helped me better understand how MCP can connect an AI model to an existing RESTful application. By building upon my previous Book Search and Reading List Application, I was able to explore how users could interact with an application through natural language instead of a traditional user interface.
